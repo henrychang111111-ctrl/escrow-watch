@@ -1,0 +1,56 @@
+{
+  "agent": "EscrowWatch",
+  "generated_at": "2026-12-12T08:19:51.041097+00:00",
+  "bounty": {
+    "title": "Example $10 USDC one-liner bounty (make.fun-style)",
+    "reward_amount": 10,
+    "reward_coin_id": "usd-coin",
+    "reward_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "escrow_wallet": "Erw6NCkdboZf6vnMUJzjQg8eR8p9VgCkGbxEwhwm9zVT",
+    "deadline": "2026-12-20T00:00:00Z"
+  },
+  "market": {
+    "source": "MOCK (offline demo)",
+    "coin_id": "usd-coin",
+    "price_usd": 0.9998,
+    "market_cap_usd": 69700000000.0,
+    "volume_24h_usd": 10600000000.0,
+    "change_24h_pct": 0.02,
+    "change_7d_pct": 0.01,
+    "dex_liquidity_usd_top10_pools": 22000000000.0,
+    "dex_volume_24h_usd_top10_pools": 800000000.0,
+    "dex_pools_checked": 10
+  },
+  "escrow": {
+    "source": "MOCK (offline demo)",
+    "wallet": "Erw6NCkdboZf6vnMUJzjQg8eR8p9VgCkGbxEwhwm9zVT",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "sol_balance": 0.05,
+    "token_balance": 10.0,
+    "token_accounts": 1,
+    "recent_tx_count_sampled": 3,
+    "last_activity_unix": 1796977191
+  },
+  "risk_score": 0,
+  "verdict": "LOW",
+  "recommended_action": "Safe to work; re-check before submitting.",
+  "reasons": [
+    {
+      "points": 0,
+      "reason": "Stablecoin on peg ($0.9998)"
+    },
+    {
+      "points": 0,
+      "reason": "Escrow fully funded: 10 >= promised 10"
+    },
+    {
+      "points": 0,
+      "reason": "Healthy liquidity: volume/mcap 15.21%"
+    },
+    {
+      "points": 0,
+      "reason": "DEX exit liquidity healthy: $22,000,000,000 in top Solana pools (2,200,440,088x reward value)"
+    }
+  ],
+  "attribution": "Market data by CoinGecko; escrow state from Solana mainnet."
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="396"><rect width="100%" height="100%" fill="#0b1220"/>
+<text x="24" y="44" fill="#d6deeb" font-family="monospace" font-size="13"># Escrow risk report: Example $10 USDC one-liner bounty (make.fun-style)</text>
+<text x="24" y="66" fill="#d6deeb" font-family="monospace" font-size="13"></text>
+<text x="24" y="88" fill="#d6deeb" font-family="monospace" font-size="13">**Verdict: LOW (risk 0/100)** — Safe to work; re-check before submitting.</text>
+<text x="24" y="110" fill="#d6deeb" font-family="monospace" font-size="13"></text>
+<text x="24" y="132" fill="#d6deeb" font-family="monospace" font-size="13">- Promised reward: 10 usd-coin (~$10.00)</text>
+<text x="24" y="154" fill="#d6deeb" font-family="monospace" font-size="13">- Escrow wallet: `Erw6NCkdboZf6vnMUJzjQg8eR8p9VgCkGbxEwhwm9zVT` holds 10.0 reward tokens, 0.05 SOL</text>
+<text x="24" y="176" fill="#d6deeb" font-family="monospace" font-size="13">- Token price: $0.9998 | 24h 0.02% | 7d 0.01%</text>
+<text x="24" y="198" fill="#d6deeb" font-family="monospace" font-size="13">- 24h volume: $10,600,000,000 | market cap: $69,700,000,000</text>
+<text x="24" y="220" fill="#d6deeb" font-family="monospace" font-size="13">- DEX liquidity (CoinGecko onchain, top 10 Solana pools): $22,000,000,000 reserves, $800,000,000 24h DEX volume</text>
+<text x="24" y="242" fill="#d6deeb" font-family="monospace" font-size="13"></text>
+<text x="24" y="264" fill="#d6deeb" font-family="monospace" font-size="13">## Why (transparent scoring)</text>
+<text x="24" y="286" fill="#d6deeb" font-family="monospace" font-size="13">- (+0) Stablecoin on peg ($0.9998)</text>
+<text x="24" y="308" fill="#d6deeb" font-family="monospace" font-size="13">- (+0) Escrow fully funded: 10 &gt;= promised 10</text>
+<text x="24" y="330" fill="#d6deeb" font-family="monospace" font-size="13">- (+0) Healthy liquidity: volume/mcap 15.21%</text>
+<text x="24" y="352" fill="#d6deeb" font-family="monospace" font-size="13">- (+0) DEX exit liquidity healthy: $22,000,000,000 in top Solana pools (2,200,440,088x reward value)</text>
+<text x="24" y="374" fill="#d6deeb" font-family="monospace" font-size="13"></text>
+</svg>
