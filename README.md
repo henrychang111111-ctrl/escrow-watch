@@ -92,7 +92,7 @@ this submission); the escrow-verification agent itself is new.
 
 ## Demo & submission
 
-- Demo video (≤3 min): _link to be added before submission_
+- Demo video (1:48): https://youtu.be/11lOPZ_mVrE
 - Submission: Superteam Long Tail — AI Agents with CoinGecko Data track.
 
 ## Roadmap

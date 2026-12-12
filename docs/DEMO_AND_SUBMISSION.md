@@ -21,8 +21,10 @@ coverage, scored transparently 0–100 with agent-readable JSON output.
 Built during Long Tail (new feature extending our existing agent
 bounty-intelligence board, described in README). AI-assisted development
 disclosed: built with an AI coding agent, human-reviewed.
-Links to fill: public GitHub repo URL, demo video URL, live demo = repo
-(no UI; CLI agent per listing rules).
+Links:
+- Public GitHub repo / live demo (no UI; CLI agent per listing rules):
+  https://github.com/henrychang111111-ctrl/escrow-watch
+- Demo video (1:48): https://youtu.be/11lOPZ_mVrE
 
 ## Verified listing requirements (checked 2026-12-12)
 - Deadline: submit before 2026-12-16 07:59 Asia/Taipei (per task brief;

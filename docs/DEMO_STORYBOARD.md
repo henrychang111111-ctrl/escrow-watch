@@ -19,5 +19,5 @@ live CoinGecko/Solana calls take ~2–5s each. Never show a real API key,
 - [ ] Dry-run both commands; confirm live run still returns HIGH (empty wallet)
 - [ ] Terminal history cleared; no `.env`, keys, email, or notifications visible
 - [ ] Narration recorded (voice or captions); total runtime ≤ 3:00
-- [ ] Upload YouTube (unlisted is fine) / Loom / X; link viewable without login
-- [ ] Paste video URL into README "Demo & submission" and the Superteam form
+- [x] Uploaded to YouTube: https://youtu.be/11lOPZ_mVrE
+- [x] Video URL pasted into README "Demo & submission"; use the same URL in the Superteam form
